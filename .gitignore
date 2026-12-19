@@ -9,4 +9,4 @@ env/
 .idea/
 .gitignore
 node_modules
-config.bat
+.vscode
